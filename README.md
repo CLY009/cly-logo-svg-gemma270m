@@ -2,9 +2,6 @@
 
 > 课程 Part B — 用 LoRA 微调 Gemma 3 270M，使其根据详细视觉提示词生成有效 SVG 徽标，并设计程序化 reward 作为训练代理指标。
 
-**作者**：CLY009  
-**仓库**：https://github.com/CLY009/cly-logo-svg-gemma270m
-
 ---
 
 ## 任务简介
@@ -115,4 +112,3 @@ print(score["score"], score["valid"], score["breakdown"])
 
 - 数据集：[roboticcam/logo-detailed-prompt](https://github.com/roboticcam/logo-detailed-prompt)
 - 基座：[LLM-Research/gemma-3-270m-it](https://modelscope.cn/models/LLM-Research/gemma-3-270m-it)（ModelScope）
-- 本仓库 reward 为 **训练代理指标**；教师侧另有私有冻结评测（含 Sonnet 视觉评审）。
