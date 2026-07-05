@@ -1,0 +1,67 @@
+{
+  "decode": {
+    "max_new_tokens": 768,
+    "do_sample": false
+  },
+  "device": "cuda:0",
+  "base": {
+    "model": "base",
+    "n": 17,
+    "mean_score": 28.8,
+    "valid_rate": 0.0,
+    "median_score": 31.8,
+    "total_gen_seconds": 258.0
+  },
+  "finetuned": {
+    "model": "finetuned",
+    "n": 17,
+    "mean_score": 69.96,
+    "valid_rate": 1.0,
+    "median_score": 69.48,
+    "total_gen_seconds": 990.4
+  },
+  "delta_mean_score": 41.16,
+  "delta_valid_rate": 1.0,
+  "examples": [
+    {
+      "prompt_preview": "A soft rounded-square badge in warm cream sits behind everything as the base shape, giving a friendly frame like a piece...",
+      "base_score": 32.21,
+      "finetuned_score": 70.43,
+      "base_svg": "<svg xmlns=\"http://www.w3.org/svg\" viewBox=\"0 0 256 256\" fill=\"none\" stroke=\"none\" stroke-width=\"1\" stroke-dash=0\" stroke-dash-dash=\"0\" stroke-dash-dash=\"0\" /></svg>",
+      "finetuned_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><defs><radialGradient id=\"cream\" cx=\"50%\" cy=\"45%\" r=\"60%\"><stop offset=\"0%\" stop-color=\"#FBF7E2\"/><stop offset=\"100%\" stop-color=\"#FBF7E2\"/></radialGradient><linearGradient id=\"sword\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#F5A2E2\"/><stop offset=\"100%\" stop-color=\"#F5A2E2\"/></linearGradient></defs><circle cx=\"128\" cy=\"128\" r=\"112\" fill=\"url(#cream)\"/><circle cx=\"128\" cy=\"128\" r=\"108\" fill=\"none\" stroke=\"#F5A2E2\" stroke-width=\"2.5\" opacity=\"0.5\"/><g stroke=\"#C9A222\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M128 128 C 108 108, 108 118, 118 128 C 128 138, 128 148, 128 152 C 128 152, 128 152, 128 152 Z\"/><path d=\"M128 128 C 108 108, 118 118, 128 128 C 138 138, 148 148, 152 152 Z\"/><pat",
+      "reference_score": 71.83
+    },
+    {
+      "prompt_preview": "A soft circular badge in pale gray-blue (#E8ECEF) sits centered as the base, giving the mark a stable, coin-like foundat...",
+      "base_score": 31.8,
+      "finetuned_score": 71.78,
+      "base_svg": "<svg xmlns=\"http://www.w3.org/svg\" viewBox=\"0 0 256 256\" fill=\"none\" stroke=\"none\" stroke-width=\"1\" stroke-dash=0\" stroke-dash-dash=\"0\" stroke-dash-dash=\"0\" /></svg>",
+      "finetuned_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><defs><radialGradient id=\"bg\" cx=\"50%\" cy=\"45%\" r=\"60%\"><stop offset=\"0%\" stop-color=\"#F2994A\" stop-opacity=\"0.55\"/><stop offset=\"100%\" stop-color=\"#F2994A\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"sun\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#E8ECEF\" stop-opacity=\"0.5\"/><stop offset=\"100%\" stop-color=\"#E8ECEF\" stop-opacity=\"0\"/></linearGradient></defs><circle cx=\"128\" cy=\"128\" r=\"112\" fill=\"none\" stroke=\"#1F4E79\" stroke-width=\"3\"/><circle cx=\"128\" cy=\"128\" r=\"108\" fill=\"none\" stroke=\"#E8ECEF\" stroke-width=\"1.5\" opacity=\"0.5\"/><circle cx=\"128\" cy=\"128\" r=\"96\" fill=\"none\" stroke=\"#E8ECEF\" stroke-width=\"1.5\" opacity=\"0.5\"/><circle cx=\"128\" cy=\"128\" r=\"90\" fill=\"none\" stroke=\"#E8ECEF\" stroke-wi",
+      "reference_score": 74.0
+    },
+    {
+      "prompt_preview": "Center a rounded amber bottle silhouette with a narrow neck and gentle shoulders, filled solid with deep forest green to...",
+      "base_score": 12.7,
+      "finetuned_score": 68.2,
+      "base_svg": "```svg\n<svg width=\"100\" height=\"100\" xmlns=\"http://www.w3.org/svg\" viewBox=\"0 0 256 256\" xmlns:defs=\"http://www.w3.org/svg\" xmlns:radii=\"http://www.w3.org/svg\" xmlns:circle=\"http://www.w3.org/svg\" xmlns:ellipse=\"http://www.w3.org/svg\" xmlns:line=\"http://www.w3.org/svg\" xmlns:g=\"http://www.w3.org/svg\" xmlns:polygon=\"http://www.w3.org/svg\" xmlns:circle=\"http://www.w3.org/svg\" xmlns:radii=\"http://www.w3.org/svg\" xmlns:circle=\"http://www.w3.org/svg\" xmlns:ellipse=\"http://www.w3.org/svg\" xmlns:line=\"http://www.w3.org/svg\" xmlns:g=\"http://www.w3.org/svg\" xmlns:polygon=\"http://www.w3.org/svg\" xmlns:circle=\"http://www.w3.org/svg\" xmlns:radii=\"http://www.w3.org/svg\" xmlns:circle=\"http://www.w3.org/svg\" xmlns:circle=\"http://www.w3.org/svg\" xmlns:ellipse=\"http://www.w3.org/svg\" xmlns:line=\"http://www",
+      "finetuned_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><defs><radialGradient id=\"bottleGrad\" cx=\"50%\" cy=\"35%\" r=\"75%\"><stop offset=\"0%\" stop-color=\"#f2f2f2\"/><stop offset=\"100%\" stop-color=\"#f2f2f2\"/><stop offset=\"100%\" stop-color=\"#c9a12a\"/></radialGradient><linearGradient id=\"bottleCap\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#f2f2f2\"/><stop offset=\"100%\" stop-color=\"#c9a12a\"/></linearGradient><linearGradient id=\"bottleShell\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#f2f2f2\"/><stop offset=\"100%\" stop-color=\"#c9a12a\"/></linearGradient></defs><circle cx=\"128\" cy=\"128\" r=\"104\" fill=\"url(#bottleGrad)\"/><circle cx=\"128\" cy=\"128\" r=\"104\" fill=\"none\" stroke=\"#f2f2f2\" stroke-width=\"3\"/><g><path d=\"M128 128 C128 108 108 100 100 100 C100 1",
+      "reference_score": 69.35
+    },
+    {
+      "prompt_preview": "Center a rounded circular badge in deep charcoal (#2D2A26) as a solid backing plate to give the mark weight and contrast...",
+      "base_score": 33.17,
+      "finetuned_score": 70.99,
+      "base_svg": "<svg xmlns=\"http://www.w3.org/svg\" viewBox=\"0 0 256 256\" fill=\"none\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"1 1 1\" stroke-dasharray=\"1 1 1\" stroke-color=\"white\" /></svg>",
+      "finetuned_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><defs><radialGradient id=\"cupGrad\" cx=\"50%\" cy=\"45%\" r=\"60%\"><stop offset=\"0%\" stop-color=\"#2D2A26\"/><stop offset=\"100%\" stop-color=\"#FF6F59\"/></radialGradient><linearGradient id=\"strawGrad\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#FF6F59\"/><stop offset=\"100%\" stop-color=\"#2D2A26\"/></linearGradient><linearGradient id=\"pearlGrad\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#4CAF9\"/><stop offset=\"100%\" stop-color=\"#FFD3E2\"/></linearGradient></defs><circle cx=\"128\" cy=\"128\" r=\"104\" fill=\"url(#cupGrad)\"/><circle cx=\"128\" cy=\"128\" r=\"104\" fill=\"none\" stroke=\"#2D2A26\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.85\"/><g><path d=\"M128 128 C110 100 90 100 80 100 C80 110 100 128 128 C12",
+      "reference_score": 72.41
+    },
+    {
+      "prompt_preview": "Centered on a clean white background, a large soft-edged circle in warm orange forms the base like a cross-section of ci...",
+      "base_score": 32.34,
+      "finetuned_score": 69.21,
+      "base_svg": "<svg xmlns=\"http://www.w3.org/svg\" viewBox=\"0 0 256 256\" fill=\"none\" stroke=\"none\" stroke-width=\"1\" stroke-dash=0\" stroke-dashart=\"dash\" stroke-linecap=\"round\" stroke-linejoin_border=\"smooth\" stroke-opacity=\"0.5\" /></svg>",
+      "finetuned_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><rect x=\"-9999\" y=\"-9999\" width=\"19998\" height=\"19998\" fill=\"#FFF5E0\"/><defs><linearGradient id=\"orange\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F5E8A0\"/><stop offset=\"100%\" stop-color=\"#F5E8A0\"/></linearGradient></defs><circle cx=\"128\" cy=\"128\" r=\"104\" fill=\"url(#orange)\"/><circle cx=\"128\" cy=\"128\" r=\"104\" fill=\"none\" stroke=\"#222222\" stroke-width=\"3\"/><g stroke=\"#222222\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M128 128 C 108 108, 108 128, 108 150 C 118 150, 128 150, 128 128 Z\"/><path d=\"M128 128 C 108 108, 108 128, 108 150 C 118 150, 128 150, 128 128 Z\"/><path d=\"M128 128 C 108 108, 108 128, 108 150 C 118 150, 128 150, 128 128 Z\"/><path d=\"M128 128 C 108 108, 108 128, 108 150 C 118 150, ",
+      "reference_score": 71.34
+    }
+  ]
+}
